@@ -1,6 +1,6 @@
 [project]
 name = "tapodate"
-version = "0.1.3"
+version = "0.1.4"
 description = "Command injection exploit to Tapo C200"
 dependencies = [
     "requests>=2.32.3",
@@ -36,7 +36,7 @@ cache_dir = ".cache/mypy_cache"
 [tool.ruff]
 cache-dir = ".cache/ruff_cache"
 line-length = 120
-target-version = "py313"
+target-version = "py314"
 
 [tool.ruff.lint]
 select = [
