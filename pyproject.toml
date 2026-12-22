@@ -1,6 +1,6 @@
 [project]
 name = "tapodate"
-version = "0.1.5"
+version = "0.1.6"
 description = "Command injection exploit to Tapo C200"
 dependencies = [
     "requests>=2.32.3",

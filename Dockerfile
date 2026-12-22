@@ -22,7 +22,7 @@ RUN pip uninstall -y pip setuptools wheel 2>/dev/null; \
 ARG VERSION
 RUN echo ${VERSION} > /usr/src/app/VERSION
 
-FROM ghcr.io/dorskfr/base-python:3.14@sha256:62f23b178e49fb0db739ca3918306de40365d89c7575bd917c245483eb48f929 AS runtime
+FROM ghcr.io/dorskfr/base-python:3.14@sha256:7057070fdacd7737a3d9077969533ac2ff474576d23e508615dadcea30b35dd3 AS runtime
 
 ARG PROJECT_NAME
 ENV PROJECT_NAME=${PROJECT_NAME}
