@@ -1,0 +1,3 @@
+#!/bin/sh
+[ -x .venv/bin/python ] || { echo "pre-push: no .venv, checks skipped; make setup/pip creates it" >&2; exit 0; }
+exec make --no-print-directory lint test
