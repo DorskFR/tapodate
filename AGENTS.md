@@ -1,6 +1,6 @@
 # tapodate
 
-This project follows kihon (`~/Documents/kihon`, from `github.com/DorskFR/kihon`). The rules below are specific to this project and override kihon.
+This project follows kihon (`~/Documents/kihon`). The rules below are specific to this project and override kihon.
 
 ## Project
 
