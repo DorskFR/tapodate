@@ -1,0 +1,2 @@
+gate = ["[ -x .venv/bin/python ] || { echo 'no .venv, checks skipped; make setup/pip creates it' >&2; exit 0; }", "make --no-print-directory lint test"]
+gate-once = false
